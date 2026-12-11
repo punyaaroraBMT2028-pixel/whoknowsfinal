@@ -1,0 +1,400 @@
+{
+ "sample": true,
+ "note": "Invented postings in Greenhouse, Lever and Ashby JSON shapes. URLs are example.com.",
+ "feeds": [
+  {
+   "source": "greenhouse",
+   "company": "Stripe",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Software Engineering Intern, Summer 2027",
+      "absolute_url": "https://example.com/jobs/Stripe/software-engineering-intern-summer-2027",
+      "location": {
+       "name": "New York"
+      },
+      "updated_at": "2026-11-20T00:00:00.000Z"
+     },
+     {
+      "id": 1001,
+      "title": "Product Management Intern, Summer 2027",
+      "absolute_url": "https://example.com/jobs/Stripe/product-management-intern-summer-2027",
+      "location": {
+       "name": "San Francisco"
+      },
+      "updated_at": "2026-11-28T00:00:00.000Z"
+     },
+     {
+      "id": 1002,
+      "title": "Strategy & Operations Intern",
+      "absolute_url": "https://example.com/jobs/Stripe/strategy-operations-intern",
+      "location": {
+       "name": "Dublin"
+      },
+      "updated_at": "2026-12-02T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "greenhouse",
+   "company": "Meta",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Data Science Intern, Summer 2027",
+      "absolute_url": "https://example.com/jobs/Meta/data-science-intern-summer-2027",
+      "location": {
+       "name": "New York"
+      },
+      "updated_at": "2026-11-18T00:00:00.000Z"
+     },
+     {
+      "id": 1001,
+      "title": "Product Design Intern",
+      "absolute_url": "https://example.com/jobs/Meta/product-design-intern",
+      "location": {
+       "name": "Menlo Park"
+      },
+      "updated_at": "2026-11-30T00:00:00.000Z"
+     },
+     {
+      "id": 1002,
+      "title": "Software Engineer Intern, Infrastructure",
+      "absolute_url": "https://example.com/jobs/Meta/software-engineer-intern-infrastructure",
+      "location": {
+       "name": "London"
+      },
+      "updated_at": "2026-12-04T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "lever",
+   "company": "Google",
+   "payload": [
+    {
+     "id": "lv-0",
+     "text": "Associate Product Manager Intern",
+     "hostedUrl": "https://example.com/jobs/Google/associate-product-manager-intern",
+     "categories": {
+      "location": "Mountain View",
+      "commitment": "Internship"
+     },
+     "createdAt": 1794614400000
+    },
+    {
+     "id": "lv-1",
+     "text": "Software Engineering Intern, BS",
+     "hostedUrl": "https://example.com/jobs/Google/software-engineering-intern-bs",
+     "categories": {
+      "location": "New York",
+      "commitment": "Internship"
+     },
+     "createdAt": 1795564800000
+    },
+    {
+     "id": "lv-2",
+     "text": "Business Analyst Intern, Cloud",
+     "hostedUrl": "https://example.com/jobs/Google/business-analyst-intern-cloud",
+     "categories": {
+      "location": "Singapore",
+      "commitment": "Internship"
+     },
+     "createdAt": 1796083200000
+    }
+   ]
+  },
+  {
+   "source": "lever",
+   "company": "McKinsey & Company",
+   "payload": [
+    {
+     "id": "lv-0",
+     "text": "Summer Business Analyst",
+     "hostedUrl": "https://example.com/jobs/McKinsey & Company/summer-business-analyst",
+     "categories": {
+      "location": "New York",
+      "commitment": "Full-time"
+     },
+     "createdAt": 1793318400000
+    },
+    {
+     "id": "lv-1",
+     "text": "Summer Business Analyst",
+     "hostedUrl": "https://example.com/jobs/McKinsey & Company/summer-business-analyst",
+     "categories": {
+      "location": "Dubai",
+      "commitment": "Full-time"
+     },
+     "createdAt": 1794182400000
+    }
+   ]
+  },
+  {
+   "source": "ashby",
+   "company": "Revolut",
+   "payload": {
+    "jobs": [
+     {
+      "title": "Graduate Product Owner Intern",
+      "location": "London",
+      "jobUrl": "https://example.com/jobs/Revolut/graduate-product-owner-intern",
+      "publishedAt": "2026-11-22T00:00:00.000Z"
+     },
+     {
+      "title": "Business Development Intern",
+      "location": "Singapore",
+      "jobUrl": "https://example.com/jobs/Revolut/business-development-intern",
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "ashby",
+   "company": "OpenAI",
+   "payload": {
+    "jobs": [
+     {
+      "title": "Research Engineer Intern",
+      "location": "San Francisco",
+      "jobUrl": "https://example.com/jobs/OpenAI/research-engineer-intern",
+      "publishedAt": "2026-11-26T00:00:00.000Z"
+     },
+     {
+      "title": "Go-to-Market Intern",
+      "location": "New York",
+      "jobUrl": "https://example.com/jobs/OpenAI/go-to-market-intern",
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "greenhouse",
+   "company": "Goldman Sachs",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Investment Banking Summer Analyst",
+      "absolute_url": "https://example.com/jobs/Goldman Sachs/investment-banking-summer-analyst",
+      "location": {
+       "name": "New York"
+      },
+      "updated_at": "2026-10-25T00:00:00.000Z"
+     },
+     {
+      "id": 1001,
+      "title": "Global Markets Summer Analyst",
+      "absolute_url": "https://example.com/jobs/Goldman Sachs/global-markets-summer-analyst",
+      "location": {
+       "name": "London"
+      },
+      "updated_at": "2026-11-03T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "greenhouse",
+   "company": "J.P. Morgan",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Investment Banking Summer Analyst",
+      "absolute_url": "https://example.com/jobs/J.P. Morgan/investment-banking-summer-analyst",
+      "location": {
+       "name": "New York"
+      },
+      "updated_at": "2026-11-01T00:00:00.000Z"
+     },
+     {
+      "id": 1001,
+      "title": "Software Engineer Program Intern",
+      "absolute_url": "https://example.com/jobs/J.P. Morgan/software-engineer-program-intern",
+      "location": {
+       "name": "Glasgow"
+      },
+      "updated_at": "2026-11-12T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "lever",
+   "company": "Grab",
+   "payload": [
+    {
+     "id": "lv-0",
+     "text": "Product Manager Intern",
+     "hostedUrl": "https://example.com/jobs/Grab/product-manager-intern",
+     "categories": {
+      "location": "Singapore",
+      "commitment": "Internship"
+     },
+     "createdAt": 1795046400000
+    },
+    {
+     "id": "lv-1",
+     "text": "Data Analyst Intern",
+     "hostedUrl": "https://example.com/jobs/Grab/data-analyst-intern",
+     "categories": {
+      "location": "Kuala Lumpur",
+      "commitment": "Internship"
+     },
+     "createdAt": 1796515200000
+    }
+   ]
+  },
+  {
+   "source": "ashby",
+   "company": "Canva",
+   "payload": {
+    "jobs": [
+     {
+      "title": "Product Marketing Intern",
+      "location": "Sydney",
+      "jobUrl": "https://example.com/jobs/Canva/product-marketing-intern",
+      "publishedAt": "2026-11-21T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "greenhouse",
+   "company": "Spotify",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Data Science Intern",
+      "absolute_url": "https://example.com/jobs/Spotify/data-science-intern",
+      "location": {
+       "name": "Stockholm"
+      },
+      "updated_at": "2026-11-16T00:00:00.000Z"
+     },
+     {
+      "id": 1001,
+      "title": "Software Engineer Intern",
+      "absolute_url": "https://example.com/jobs/Spotify/software-engineer-intern",
+      "location": {
+       "name": "New York"
+      },
+      "updated_at": "2026-12-02T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "lever",
+   "company": "Deloitte",
+   "payload": [
+    {
+     "id": "lv-0",
+     "text": "Consulting Summer Scholar",
+     "hostedUrl": "https://example.com/jobs/Deloitte/consulting-summer-scholar",
+     "categories": {
+      "location": "Chicago",
+      "commitment": "Full-time"
+     },
+     "createdAt": 1793145600000
+    },
+    {
+     "id": "lv-1",
+     "text": "Strategy Analyst Intern",
+     "hostedUrl": "https://example.com/jobs/Deloitte/strategy-analyst-intern",
+     "categories": {
+      "location": "Dubai",
+      "commitment": "Internship"
+     },
+     "createdAt": 1795910400000
+    }
+   ]
+  },
+  {
+   "source": "greenhouse",
+   "company": "Unilever",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Future Leaders Internship, Marketing",
+      "absolute_url": "https://example.com/jobs/Unilever/future-leaders-internship-marketing",
+      "location": {
+       "name": "London"
+      },
+      "updated_at": "2026-11-07T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "ashby",
+   "company": "Anthropic",
+   "payload": {
+    "jobs": [
+     {
+      "title": "Software Engineer, New Grad",
+      "location": "San Francisco",
+      "jobUrl": "https://example.com/jobs/Anthropic/software-engineer-new-grad",
+      "publishedAt": "2026-12-01T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "greenhouse",
+   "company": "Jane Street",
+   "payload": {
+    "jobs": [
+     {
+      "id": 1000,
+      "title": "Quantitative Trading Intern",
+      "absolute_url": "https://example.com/jobs/Jane Street/quantitative-trading-intern",
+      "location": {
+       "name": "New York"
+      },
+      "updated_at": "2026-11-02T00:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "source": "lever",
+   "company": "Datadog",
+   "payload": [
+    {
+     "id": "lv-0",
+     "text": "Software Engineering Intern",
+     "hostedUrl": "https://example.com/jobs/Datadog/software-engineering-intern",
+     "categories": {
+      "location": "New York",
+      "commitment": "Internship"
+     },
+     "createdAt": 1794355200000
+    }
+   ]
+  },
+  {
+   "source": "ashby",
+   "company": "Ramp",
+   "payload": {
+    "jobs": [
+     {
+      "title": "Strategy & Operations Intern",
+      "location": "New York",
+      "jobUrl": "https://example.com/jobs/Ramp/strategy-operations-intern",
+      "publishedAt": "2026-11-24T00:00:00.000Z"
+     }
+    ]
+   }
+  }
+ ]
+}

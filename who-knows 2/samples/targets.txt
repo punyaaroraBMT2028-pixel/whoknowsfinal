@@ -1,0 +1,80 @@
+Stripe
+Google
+Microsoft
+Amazon
+Meta
+Apple
+Airbnb
+Uber
+Spotify
+Shopify
+Notion
+Figma
+OpenAI
+Anthropic
+NVIDIA
+Salesforce
+Adobe
+Netflix
+Canva
+Revolut
+Wise
+Klarna
+Plaid
+Ramp
+Brex
+Coinbase
+Robinhood
+Monzo
+Rippling
+Datadog
+Atlassian
+Databricks
+Snowflake
+Palantir
+Scale AI
+Perplexity
+Mistral AI
+Duolingo
+LinkedIn
+Tesla
+SpaceX
+McKinsey
+BCG
+Bain & Company
+Oliver Wyman
+Kearney
+Roland Berger
+Deloitte
+PwC
+EY
+KPMG
+Accenture
+Goldman Sachs
+JP Morgan
+Morgan Stanley
+BlackRock
+Citi
+HSBC
+Barclays
+Jane Street
+Citadel
+Visa
+Mastercard
+American Express
+Sequoia Capital
+Andreessen Horowitz
+Y Combinator
+Unilever
+P&G
+L'Oréal
+Nike
+Red Bull
+Grab
+Flipkart
+Zomato
+Razorpay
+Zepto
+Careem
+Bloomberg
+The New York Times

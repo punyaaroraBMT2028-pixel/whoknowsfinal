@@ -1,0 +1,10 @@
+﻿Notes:
+"When exporting your connection data, you may notice that some of the email addresses are missing."
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Ada,Quote,https://www.linkedin.com/in/example-ada,,"Stripe, Inc.","Engineer, Payments ""Core""",03 Jan 2025
+Ben,Newline,https://www.linkedin.com/in/example-ben,,"Bain & Company","Associate
+Consultant",11 Nov 2024
+Cy,Blank,https://www.linkedin.com/in/example-cy,,,,15 Mar 2023
+,,,,Ghost Co,Nobody,01 Jan 2020
+Dee,Iso,https://www.linkedin.com/in/example-dee,dee@example.com,Facebook,Technical Recruiter,2026-06-01

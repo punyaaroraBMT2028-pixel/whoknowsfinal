@@ -1,0 +1,13 @@
+{
+  "name": "who-knows",
+  "version": "1.0.0",
+  "description": "Your batch already knows someone at every company you want. Merge your cohort's LinkedIn exports into one private, searchable map.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000",
+    "cohort": "node scripts/make-cohort.mjs"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}

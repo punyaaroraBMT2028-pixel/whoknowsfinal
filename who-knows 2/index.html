@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Knows</title>
+<meta name="claude:search" content="Who Knows merges a student cohort's LinkedIn connection exports into one private, searchable map. Search a company to see which batchmates know people there and in what roles, with names hidden until the batchmate approves an intro request. Includes target-list coverage and an intro approval flow. Clean search page with result cards, like a people directory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="11" cy="12" r="5" fill="#121417"/><circle cx="29" cy="11" r="4" fill="#121417"/><circle cx="20" cy="29" r="6" fill="#0F766E"/><path d="M11 12L20 29M29 11L20 29M11 12L29 11" stroke="#121417" stroke-width="2"/></svg><span>who knows</span></div>
+  <p class="tag">Your batch already knows someone at every company you want.</p>
+  <div class="actions">
+    <label class="as">Viewing as <select id="viewer" aria-label="Viewing as"></select></label>
+    <button id="bUpload" class="solid">Add my LinkedIn export</button>
+  </div>
+</header>
+
+<main>
+  <div class="note" id="note">Sample cohort: 117 <b>synthetic</b> students in LinkedIn's real export format. Every person here is invented. <button class="link" id="bWhy">How it works</button></div>
+
+  <section class="hero" aria-labelledby="hh">
+    <h1 id="hh">Who in your batch knows someone at…</h1>
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Type a company: Stripe, McKinsey, Google…" autocomplete="off" aria-label="Company" aria-controls="sugg">
+      <div id="sugg" role="listbox" hidden></div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="stats" id="stats"></p>
+  </section>
+
+  <div class="grid">
+    <section class="panel results" aria-live="polite" aria-labelledby="rh">
+      <div class="rhead">
+        <h2 id="rh">Search a company to start</h2>
+        <label class="want">I'm looking for <select id="want"></select></label>
+      </div>
+      <div id="forjob"></div>
+      <p class="sub" id="rsub"></p>
+      <div id="direct"></div>
+      <div id="cards"></div>
+    </section>
+
+    <aside class="side">
+      <section class="panel" aria-labelledby="ch">
+        <h2 id="ch">Your applications</h2>
+        <div class="cov"><div class="covnum" id="covnum"></div><div class="covtxt" id="covtxt"></div></div>
+        <div class="meter"><i id="covbar"></i></div>
+        <div id="covlist" class="covlist"></div>
+        <details class="edit"><summary>Edit your target list</summary>
+          <textarea id="targets" rows="8" aria-label="Target companies, one per line"></textarea>
+        </details>
+      </section>
+      <section class="panel" aria-labelledby="qh">
+        <h2 id="qh">Intro requests</h2>
+        <div id="reqs"></div>
+      </section>
+    </aside>
+  </div>
+
+  <section class="panel jobs" aria-labelledby="jh">
+    <div class="rhead">
+      <div><h2 id="jh">Openings with a warm path</h2><p class="sub" id="jsub"></p></div>
+      <label class="chk"><input type="checkbox" id="internOnly" checked> Internships only</label>
+    </div>
+    <div id="jobs"></div>
+  </section>
+
+  <footer class="foot">Files are read in your browser. In this demo the whole cohort lives in this page; contact names sit in each student's private vault and are shown only after that student approves.</footer>
+</main>
+
+<dialog id="askDlg" aria-labelledby="ah">
+  <form method="dialog">
+    <h2 id="ah">Ask for an intro</h2>
+    <p class="sub" id="askWho"></p>
+    <textarea id="askMsg" rows="7" aria-label="Your message"></textarea>
+    <div class="drow end"><button value="cancel" class="ghost">Cancel</button><button id="bSend" value="send" class="solid">Send request</button></div>
+  </form>
+</dialog>
+
+<dialog id="upDlg" aria-labelledby="uh">
+  <form method="dialog">
+    <h2 id="uh">Add your LinkedIn connections</h2>
+    <ol class="steps"><li>On LinkedIn: <b>Settings → Data privacy → Get a copy of your data</b>.</li><li>Pick <b>Connections</b> and request the archive. It usually arrives within minutes.</li><li>Drop <b>Connections.csv</b> here.</li></ol>
+    <label class="drop" id="drop">Drop Connections.csv or click to choose<input type="file" id="file" accept=".csv,text/csv"></label>
+    <div class="sync"><button type="button" class="ghost" disabled>Connect LinkedIn in one click</button><span class="sub">Coming next: optional sync through Unipile, with your consent. The file export always works.</span></div>
+    <p class="sub" id="upInfo"></p>
+    <div class="drow end"><button value="cancel" class="ghost">Cancel</button><button id="bJoin" value="join" class="solid" disabled>Join the map</button></div>
+  </form>
+</dialog>
+
+<dialog id="msgDlg" aria-labelledby="mh">
+  <form method="dialog">
+    <h2 id="mh">Message</h2>
+    <p class="sub" id="msgWho"></p>
+    <textarea id="msgTxt" rows="11" aria-label="Message draft"></textarea>
+    <div class="drow end"><button value="close" class="ghost">Close</button><button id="bCopyMsg" type="button" class="solid">Copy message</button></div>
+  </form>
+</dialog>
+
+<dialog id="introDlg" aria-labelledby="ih">
+  <form method="dialog">
+    <h2 id="ih">Intro approved</h2>
+    <p class="sub" id="introWho"></p>
+    <textarea id="introTxt" rows="10" aria-label="Intro email draft"></textarea>
+    <div class="drow end"><button value="close" class="ghost">Close</button><button id="bCopyIntro" type="button" class="solid">Copy email</button></div>
+  </form>
+</dialog>
+
+<dialog id="whyDlg" aria-labelledby="wh">
+  <form method="dialog">
+    <h2 id="wh">How Who Knows works</h2>
+    <ol class="steps">
+      <li><b>Everyone drops in their LinkedIn export.</b> LinkedIn gives every user a Connections.csv: name, company, role, date connected.</li>
+      <li><b>The batch's networks merge into one map.</b> The shared map stores only <i>who in the batch</i> knows someone at <i>which company</i>, in <i>what role</i>. No contact names.</li>
+      <li><b>You search a company.</b> You see batchmates and the roles they can reach, ranked: recruiters and people in the role you want first.</li>
+      <li><b>You ask; they decide.</b> The name is revealed only if your batchmate approves, with an intro email drafted for them.</li>
+    </ol>
+    <div class="drow end"><button value="close" class="solid">Got it</button></div>
+  </form>
+</dialog>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
