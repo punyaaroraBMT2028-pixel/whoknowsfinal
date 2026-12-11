@@ -1,0 +1,449 @@
+Notes:
+"When exporting your connection data, you may notice that some of the email addresses are missing. You will only see email addresses for connections who have allowed their connections to see or download their email address."
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Liam,Iyer,https://www.linkedin.com/in/synthetic-liam-iyer-52-0,,New York University,Teaching Assistant,24 Dec 2021
+Diego,Diallo,https://www.linkedin.com/in/synthetic-diego-diallo-52-1,,Columbia University,Student,18 Feb 2023
+Olu,Lim,https://www.linkedin.com/in/synthetic-olu-lim-52-2,,Tetr College of Business,Student,05 Jan 2021
+Kabir,Khan,https://www.linkedin.com/in/synthetic-kabir-khan-52-3,,Lumlolum Capital,Staff Engineer,23 Dec 2022
+Aditi,Kim,https://www.linkedin.com/in/synthetic-aditi-kim-52-4,,New York University,Teaching Assistant,17 Jan 2022
+Naledi,Suzuki,https://www.linkedin.com/in/synthetic-naledi-suzuki-52-5,,Columbia University,Student,17 Jul 2024
+Wei,Farouk,https://www.linkedin.com/in/synthetic-wei-farouk-52-6,,Universidad de los Andes,Student,28 Mar 2021
+Rohan,Castillo,https://www.linkedin.com/in/synthetic-rohan-castillo-52-7,,,Student,09 Apr 2022
+Chen,Wong,https://www.linkedin.com/in/synthetic-chen-wong-52-8,,Lumsol Studio,Engineering Manager,22 Jul 2025
+Rania,Alvarez,https://www.linkedin.com/in/synthetic-rania-alvarez-52-9,,Bocconi University,Student Ambassador,16 Feb 2026
+Noah,Sato,https://www.linkedin.com/in/synthetic-noah-sato-52-10,,Novyarrik Logistics,Software Engineer,08 Feb 2022
+Liam,Santos,https://www.linkedin.com/in/synthetic-liam-santos-52-11,,Solfenix Ventures,Director of Product,12 Jul 2024
+Arjun,Mishra,https://www.linkedin.com/in/synthetic-arjun-mishra-52-12,,Ashoka University,BBA Candidate,14 Feb 2023
+Sofia,Petrov,https://www.linkedin.com/in/synthetic-sofia-petrov-52-13,,KPMG,Engagement Manager,06 Apr 2026
+Priya,Han,https://www.linkedin.com/in/synthetic-priya-han-52-14,,Universidad de los Andes,Student,22 Apr 2021
+Liam,Rahman,https://www.linkedin.com/in/synthetic-liam-rahman-52-15,,BlackRock,Campus Recruiter,15 May 2026
+Yuki,Zhang,https://www.linkedin.com/in/synthetic-yuki-zhang-52-16,,Yarion Logistics,Engineering Manager,27 Dec 2023
+Alejandro,Mendes,https://www.linkedin.com/in/synthetic-alejandro-mendes-52-17,,London School of Economics,BBA Candidate,13 Apr 2023
+Khalid,Santos,https://www.linkedin.com/in/synthetic-khalid-santos-52-18,,University of Lagos,BBA Candidate,25 Oct 2024
+Naledi,Kapoor,https://www.linkedin.com/in/synthetic-naledi-kapoor-52-19,,,Freelancer,17 Jan 2026
+Mei,Koh,https://www.linkedin.com/in/synthetic-mei-koh-52-20,,London School of Economics,Student Ambassador,21 Feb 2023
+Kai,Yilmaz,https://www.linkedin.com/in/synthetic-kai-yilmaz-52-21,,London School of Economics,BBA Candidate,18 Nov 2025
+Yara,Zhang,https://www.linkedin.com/in/synthetic-yara-zhang-52-22,,Bryfen Systems,Data Analyst,20 Jun 2025
+Rafael,Obi,https://www.linkedin.com/in/synthetic-rafael-obi-52-23,,,Open to work,06 Dec 2025
+Valentina,Rahman,https://www.linkedin.com/in/synthetic-valentina-rahman-52-24,,KPMG,Senior Consultant,13 Aug 2025
+Alejandro,Rossi,https://www.linkedin.com/in/synthetic-alejandro-rossi-52-25,,London School of Economics,Student,24 Dec 2021
+Khalid,Park,https://www.linkedin.com/in/synthetic-khalid-park-52-26,,Brytrelyar Bio,Software Engineer,18 Aug 2025
+Tomas,Rahman,https://www.linkedin.com/in/synthetic-tomas-rahman-52-27,,University of Toronto,Teaching Assistant,11 Sep 2025
+Sara,Nakamura,https://www.linkedin.com/in/synthetic-sara-nakamura-52-28,,Bocconi University,BBA Candidate,13 Feb 2022
+Vikram,Torres,https://www.linkedin.com/in/synthetic-vikram-torres-52-29,,L'Oréal,Supply Chain Analyst,26 Nov 2026
+Kenji,Pereira,https://www.linkedin.com/in/synthetic-kenji-pereira-52-30,,Ashoka University,BBA Candidate,26 Jun 2023
+Jia,Torres,https://www.linkedin.com/in/synthetic-jia-torres-52-31,,University of Lagos,Teaching Assistant,03 Dec 2023
+Wei,Haddad,https://www.linkedin.com/in/synthetic-wei-haddad-52-32,,University of Toronto,Teaching Assistant,20 Apr 2025
+Dina,Das,https://www.linkedin.com/in/synthetic-dina-das-52-33,,Oradralo Capital,Product Manager,06 Nov 2026
+Isabel,Nakamura,https://www.linkedin.com/in/synthetic-isabel-nakamura-52-34,,Ionmintvex Ventures,Software Engineer,19 Aug 2023
+Mohammed,Kapoor,https://www.linkedin.com/in/synthetic-mohammed-kapoor-52-35,,Rikixbry Labs,Software Engineer,26 Jun 2023
+Vikram,Yilmaz,https://www.linkedin.com/in/synthetic-vikram-yilmaz-52-36,,Bocconi University,Teaching Assistant,15 Apr 2020
+Chidi,Petrov,https://www.linkedin.com/in/synthetic-chidi-petrov-52-37,,London School of Economics,BBA Candidate,22 Jan 2025
+Ines,Suzuki,https://www.linkedin.com/in/synthetic-ines-suzuki-52-38,,,Freelancer,28 Jun 2024
+Javier,Kapoor,https://www.linkedin.com/in/synthetic-javier-kapoor-52-39,,University of Lagos,BBA Candidate,05 Feb 2022
+Beatriz,Patel,https://www.linkedin.com/in/synthetic-beatriz-patel-52-40,,Tetr College of Business,Student,24 Feb 2020
+Tomas,Saleh,https://www.linkedin.com/in/synthetic-tomas-saleh-52-41,,Vexume Foods,Talent Acquisition Partner,28 Nov 2026
+Nour,Singh,https://www.linkedin.com/in/synthetic-nour-singh-52-42,nour.singh@example.com,Trelume,Software Engineering Intern,24 Jan 2021
+Hana,Nair,https://www.linkedin.com/in/synthetic-hana-nair-52-43,,University of Lagos,BBA Candidate,17 Sep 2025
+Yara,Suzuki,https://www.linkedin.com/in/synthetic-yara-suzuki-52-44,,New York University,BBA Candidate,21 Jun 2022
+Daniel,Nakamura,https://www.linkedin.com/in/synthetic-daniel-nakamura-52-45,,Tetr College of Business,Teaching Assistant,28 Jul 2025
+Aarav,Patel,https://www.linkedin.com/in/synthetic-aarav-patel-52-46,,Corfenyar Capital,Member of Technical Staff,11 Apr 2025
+Lina,Novak,https://www.linkedin.com/in/synthetic-lina-novak-52-47,,New York University,Student Ambassador,11 Nov 2021
+Kenji,Mwangi,https://www.linkedin.com/in/synthetic-kenji-mwangi-52-48,,American University of Dubai,Student,16 Feb 2023
+Fatima,Singh,https://www.linkedin.com/in/synthetic-fatima-singh-52-49,,London School of Economics,Student,27 Jun 2022
+Ayesha,Osei,https://www.linkedin.com/in/synthetic-ayesha-osei-52-50,,Novmintora Health,Software Engineer,09 Jun 2026
+Sofia,Khan,https://www.linkedin.com/in/synthetic-sofia-khan-52-51,,London School of Economics,Student,20 Jul 2025
+Ananya,Petrov,https://www.linkedin.com/in/synthetic-ananya-petrov-52-52,,Universidad de los Andes,BBA Candidate,10 Dec 2023
+Andre,Lopez,https://www.linkedin.com/in/synthetic-andre-lopez-52-53,,London School of Economics,BBA Candidate,05 Mar 2022
+Ravi,Nair,https://www.linkedin.com/in/synthetic-ravi-nair-52-54,,Soldra Systems,Brand Manager,11 Jun 2025
+Ravi,Chen,https://www.linkedin.com/in/synthetic-ravi-chen-52-55,,Helrik Pay,Member of Technical Staff,03 Mar 2026
+Javier,Nair,https://www.linkedin.com/in/synthetic-javier-nair-52-56,,University of Lagos,BBA Candidate,26 Feb 2023
+Vikram,Kapoor,https://www.linkedin.com/in/synthetic-vikram-kapoor-52-57,,National University of Singapore,Student,28 Dec 2022
+Daniel,Saleh,https://www.linkedin.com/in/synthetic-daniel-saleh-52-58,,Sollumvant Bio,Strategy & Operations Associate,15 Jul 2020
+Vikram,Novak,https://www.linkedin.com/in/synthetic-vikram-novak-52-59,,Palrik Labs,Talent Acquisition Partner,25 Oct 2023
+Maya,Moreau,https://www.linkedin.com/in/synthetic-maya-moreau-52-60,,Palvex,Assistant Brand Manager,26 Feb 2026
+Lina,Khan,https://www.linkedin.com/in/synthetic-lina-khan-52-61,,Quilsolzo,Brand Manager,02 Jul 2024
+Chen,Qureshi,https://www.linkedin.com/in/synthetic-chen-qureshi-52-62,,Tetr College of Business,Student Ambassador,09 Feb 2022
+Nour,Castillo,https://www.linkedin.com/in/synthetic-nour-castillo-52-63,,,Freelancer,25 Nov 2026
+Nina,Nair,https://www.linkedin.com/in/synthetic-nina-nair-52-64,,Vexix Bio,Software Engineer,22 Jan 2023
+Zain,Lopez,https://www.linkedin.com/in/synthetic-zain-lopez-52-65,,Loumedra AI,Brand Manager,13 Sep 2026
+Naledi,Saleh,https://www.linkedin.com/in/synthetic-naledi-saleh-52-66,,University of Toronto,Student Ambassador,20 Mar 2022
+Alejandro,Tan,https://www.linkedin.com/in/synthetic-alejandro-tan-52-67,,New York University,Student Ambassador,11 Apr 2023
+Kenji,Santos,https://www.linkedin.com/in/synthetic-kenji-santos-52-68,,Yarfen Foods,Clinical Data Scientist,03 Oct 2024
+Mohammed,Kim,https://www.linkedin.com/in/synthetic-mohammed-kim-52-69,,Ionquilume AI,Management Trainee,19 Dec 2021
+Amara,Abara,https://www.linkedin.com/in/synthetic-amara-abara-52-70,,Yarsolume Robotics,Product Manager,07 Nov 2026
+Bilal,Garcia,https://www.linkedin.com/in/synthetic-bilal-garcia-52-71,,Bryora Capital,Member of Technical Staff,02 Aug 2020
+Noah,Adeyemi,https://www.linkedin.com/in/synthetic-noah-adeyemi-52-72,,Bocconi University,Student Ambassador,07 Jan 2023
+Mei,Zhang,https://www.linkedin.com/in/synthetic-mei-zhang-52-73,,Revolut,Software Engineer,14 Jun 2026
+Rania,Fernandes,https://www.linkedin.com/in/synthetic-rania-fernandes-52-74,,Lonovora Health,Management Trainee,12 Oct 2025
+Priya,Farouk,https://www.linkedin.com/in/synthetic-priya-farouk-52-75,,Columbia University,BBA Candidate,04 Mar 2022
+Lucas,Suzuki,https://www.linkedin.com/in/synthetic-lucas-suzuki-52-76,,Kesdra Bio,Research Engineer,04 Mar 2019
+Ananya,Tran,https://www.linkedin.com/in/synthetic-ananya-tran-52-77,,National University of Singapore,Student Ambassador,25 Mar 2024
+Arjun,Adeyemi,https://www.linkedin.com/in/synthetic-arjun-adeyemi-52-78,,Quilix Ventures,Technical Recruiter,20 Jul 2023
+Sara,Bauer,https://www.linkedin.com/in/synthetic-sara-bauer-52-79,,Brypaldra AI,Growth Marketing Manager,06 Mar 2019
+Tomas,Abara,https://www.linkedin.com/in/synthetic-tomas-abara-52-80,,Deloitte,Senior Consultant,19 May 2024
+Chen,Oliveira,https://www.linkedin.com/in/synthetic-chen-oliveira-52-81,,University of Lagos,BBA Candidate,06 Oct 2023
+Chidi,Park,https://www.linkedin.com/in/synthetic-chidi-park-52-82,,New York University,Student,24 Aug 2023
+Zain,Ng,https://www.linkedin.com/in/synthetic-zain-ng-52-83,,Vantyar AI,Risk Analyst,21 Nov 2026
+Amara,Farouk,https://www.linkedin.com/in/synthetic-amara-farouk-52-84,,Draixpal Robotics,Software Engineer,10 Jun 2024
+Aditi,Santos,https://www.linkedin.com/in/synthetic-aditi-santos-52-85,,Vantnov Robotics,Go-to-Market Lead,17 Apr 2025
+Rafael,Obi,https://www.linkedin.com/in/synthetic-rafael-obi-52-86,,Tetr College of Business,Student,18 Jan 2021
+Rohan,Han,https://www.linkedin.com/in/synthetic-rohan-han-52-87,,Columbia University,Student,20 Oct 2022
+Vikram,Costa,https://www.linkedin.com/in/synthetic-vikram-costa-52-88,,Dranovvex,Marketing Associate,11 May 2024
+Javier,Bakr,https://www.linkedin.com/in/synthetic-javier-bakr-52-89,,Dranovix Bio,Software Engineer,28 Aug 2025
+Nadia,Mahmoud,https://www.linkedin.com/in/synthetic-nadia-mahmoud-52-90,,Fenquil Studio,Technical Recruiter,15 May 2023
+Emeka,Garcia,https://www.linkedin.com/in/synthetic-emeka-garcia-52-91,,Bryfen Bio,Software Engineer,27 Oct 2024
+Yuki,Eze,https://www.linkedin.com/in/synthetic-yuki-eze-52-92,,American University of Dubai,Student Ambassador,27 Aug 2020
+Emeka,Farouk,https://www.linkedin.com/in/synthetic-emeka-farouk-52-93,,University of Lagos,Student,12 Nov 2021
+Yuki,Rao,https://www.linkedin.com/in/synthetic-yuki-rao-52-94,,Vantdrapal Logistics,Product Manager,10 Feb 2019
+Hana,Obi,https://www.linkedin.com/in/synthetic-hana-obi-52-95,,Treldraix Labs,Product Manager,23 Dec 2025
+Fatima,Rossi,https://www.linkedin.com/in/synthetic-fatima-rossi-52-96,,Razorpay,Growth Marketing Manager,19 Feb 2022
+Aarav,Qureshi,https://www.linkedin.com/in/synthetic-aarav-qureshi-52-97,,Ashoka University,Student,20 Nov 2026
+Valentina,Patel,https://www.linkedin.com/in/synthetic-valentina-patel-52-98,,National University of Singapore,Student,22 Feb 2025
+Ishaan,Tan,https://www.linkedin.com/in/synthetic-ishaan-tan-52-99,,Trelmintbry Bio,Product Manager,22 Jun 2026
+Aditi,Novak,https://www.linkedin.com/in/synthetic-aditi-novak-52-100,,University of Lagos,BBA Candidate,21 May 2024
+Rafael,Chen,https://www.linkedin.com/in/synthetic-rafael-chen-52-101,,Yartrelsol Capital,Recruiter,13 Jun 2025
+Lara,Haddad,https://www.linkedin.com/in/synthetic-lara-haddad-52-102,,Universidad de los Andes,Student,03 Sep 2023
+Gabriel,Novak,https://www.linkedin.com/in/synthetic-gabriel-novak-52-103,,Umefen Bio,Software Engineer,21 Oct 2020
+Aarav,Garcia,https://www.linkedin.com/in/synthetic-aarav-garcia-52-104,,Corariari Logistics,Data Scientist,04 May 2023
+Zoe,Iyer,https://www.linkedin.com/in/synthetic-zoe-iyer-52-105,,Novion Foods,Operations Lead,03 Dec 2025
+Elena,Banerjee,https://www.linkedin.com/in/synthetic-elena-banerjee-52-106,,National University of Singapore,Student,18 Feb 2025
+Andre,Haddad,https://www.linkedin.com/in/synthetic-andre-haddad-52-107,,Yarsolume Robotics,Risk Analyst,24 Oct 2026
+Wei,Ng,https://www.linkedin.com/in/synthetic-wei-ng-52-108,wei.ng@example.com,University of Lagos,Teaching Assistant,18 Jul 2019
+Zara,Khan,https://www.linkedin.com/in/synthetic-zara-khan-52-109,,University of Toronto,Student Ambassador,10 Dec 2022
+Valentina,Pereira,https://www.linkedin.com/in/synthetic-valentina-pereira-52-110,,Zoixvex Bio,Brand Manager,21 Nov 2021
+Zoe,Vargas,https://www.linkedin.com/in/synthetic-zoe-vargas-52-111,,Bocconi University,Student Ambassador,03 Apr 2023
+Mohammed,Das,https://www.linkedin.com/in/synthetic-mohammed-das-52-112,,New York University,BBA Candidate,19 Feb 2025
+Tariq,Das,https://www.linkedin.com/in/synthetic-tariq-das-52-113,,Quilpal Studio,Product Manager,07 Feb 2025
+Valentina,Farouk,https://www.linkedin.com/in/synthetic-valentina-farouk-52-114,,Accenture,Manager,02 Feb 2026
+Sebastian,Tan,https://www.linkedin.com/in/synthetic-sebastian-tan-52-115,,Fenheltera Logistics,Management Trainee,07 Jun 2024
+Alejandro,Singh,https://www.linkedin.com/in/synthetic-alejandro-singh-52-116,,Fenume AI,Brand Manager,18 Nov 2021
+Rafael,Obi,https://www.linkedin.com/in/synthetic-rafael-obi-52-117,,University of Lagos,Teaching Assistant,11 Oct 2025
+Amara,Lee,https://www.linkedin.com/in/synthetic-amara-lee-52-118,,Tetr College of Business,Teaching Assistant,01 Feb 2026
+Amara,Lopez,https://www.linkedin.com/in/synthetic-amara-lopez-52-119,,Palrik Labs,Growth Marketing Manager,24 May 2022
+Sara,Yilmaz,https://www.linkedin.com/in/synthetic-sara-yilmaz-52-120,,,Open to work,20 Apr 2025
+Lucas,Saleh,https://www.linkedin.com/in/synthetic-lucas-saleh-52-121,,,Open to work,28 Feb 2026
+Khalid,Gupta,https://www.linkedin.com/in/synthetic-khalid-gupta-52-122,,London School of Economics,Teaching Assistant,14 Feb 2026
+Sebastian,Santos,https://www.linkedin.com/in/synthetic-sebastian-santos-52-123,,National University of Singapore,Student,21 Oct 2021
+Alejandro,Bakr,https://www.linkedin.com/in/synthetic-alejandro-bakr-52-124,,New York University,Student Ambassador,25 Aug 2023
+Sebastian,Bakr,https://www.linkedin.com/in/synthetic-sebastian-bakr-52-125,,Columbia University,Teaching Assistant,27 Oct 2026
+Vikram,Mishra,https://www.linkedin.com/in/synthetic-vikram-mishra-52-126,,Bocconi University,Student,04 Dec 2023
+Nadia,Nair,https://www.linkedin.com/in/synthetic-nadia-nair-52-127,,Keslopal Pay,Head of Partnerships,21 Apr 2025
+Alejandro,Das,https://www.linkedin.com/in/synthetic-alejandro-das-52-128,,Rikcorfen Logistics,Head of Partnerships,25 Feb 2021
+Zain,Santos,https://www.linkedin.com/in/synthetic-zain-santos-52-129,,University of Lagos,Teaching Assistant,12 Sep 2025
+Wei,Verma,https://www.linkedin.com/in/synthetic-wei-verma-52-130,,Ashoka University,BBA Candidate,12 Jan 2023
+Mira,Khan,https://www.linkedin.com/in/synthetic-mira-khan-52-131,,Columbia University,Teaching Assistant,08 Nov 2023
+Fatima,Suzuki,https://www.linkedin.com/in/synthetic-fatima-suzuki-52-132,,Yarsolmint Robotics,Operations Lead,15 Sep 2020
+Sebastian,Koh,https://www.linkedin.com/in/synthetic-sebastian-koh-52-133,,Fenhel Bio,Management Trainee,07 Nov 2025
+Felix,Das,https://www.linkedin.com/in/synthetic-felix-das-52-134,,Yarashnov Health,Assistant Brand Manager,25 Aug 2026
+Nadia,Silva,https://www.linkedin.com/in/synthetic-nadia-silva-52-135,,University of Lagos,Student,27 Jun 2021
+Nina,Diallo,https://www.linkedin.com/in/synthetic-nina-diallo-52-136,,Shopify,Technical Recruiter,11 Sep 2025
+Rania,Castillo,https://www.linkedin.com/in/synthetic-rania-castillo-52-137,,Zobry Ventures,Technical Recruiter,02 Jun 2025
+Nina,Suzuki,https://www.linkedin.com/in/synthetic-nina-suzuki-52-138,nina.suzuki@example.com,,Freelancer,04 Nov 2026
+Kofi,Garcia,https://www.linkedin.com/in/synthetic-kofi-garcia-52-139,,Salesforce,Staff Engineer,25 May 2025
+Daniel,Reyes,https://www.linkedin.com/in/synthetic-daniel-reyes-52-140,,Oralum Logistics,Software Engineer,13 Jun 2024
+Hassan,Wang,https://www.linkedin.com/in/synthetic-hassan-wang-52-141,hassan.wang@example.com,Columbia University,Student,21 Aug 2025
+Vikram,Kato,https://www.linkedin.com/in/synthetic-vikram-kato-52-142,,Bocconi University,Student Ambassador,08 Sep 2020
+Ravi,Vargas,https://www.linkedin.com/in/synthetic-ravi-vargas-52-143,,Yarrikpal Logistics,Risk Analyst,16 Jan 2019
+Javier,Obi,https://www.linkedin.com/in/synthetic-javier-obi-52-144,,Ionbrypal Ventures,Talent Acquisition Specialist,09 May 2025
+Leila,Okafor,https://www.linkedin.com/in/synthetic-leila-okafor-52-145,,Brysol Systems,Data Analyst,27 Jul 2024
+Karan,Osei,https://www.linkedin.com/in/synthetic-karan-osei-52-146,,Rikumeari Studio,Recruiter,04 Feb 2020
+Kai,Farouk,https://www.linkedin.com/in/synthetic-kai-farouk-52-147,,American University of Dubai,Student,24 Mar 2021
+Camila,Pereira,https://www.linkedin.com/in/synthetic-camila-pereira-52-148,,Universidad de los Andes,BBA Candidate,01 Mar 2021
+Dina,Mensah,https://www.linkedin.com/in/synthetic-dina-mensah-52-149,,Universidad de los Andes,BBA Candidate,10 Oct 2026
+Rohan,Diallo,https://www.linkedin.com/in/synthetic-rohan-diallo-52-150,,Universidad de los Andes,Teaching Assistant,11 May 2020
+Hana,Chen,https://www.linkedin.com/in/synthetic-hana-chen-52-151,,American University of Dubai,Teaching Assistant,19 Nov 2021
+Kofi,Rahman,https://www.linkedin.com/in/synthetic-kofi-rahman-52-152,,Tetr College of Business,BBA Candidate,22 Dec 2020
+Zain,Petrov,https://www.linkedin.com/in/synthetic-zain-petrov-52-153,,Universidad de los Andes,Student Ambassador,12 Nov 2023
+Zoe,Obi,https://www.linkedin.com/in/synthetic-zoe-obi-52-154,,Helpal Health,Software Engineer,21 Jun 2025
+Diego,Shah,https://www.linkedin.com/in/synthetic-diego-shah-52-155,,University of Lagos,Student,07 Apr 2026
+Zoe,Bauer,https://www.linkedin.com/in/synthetic-zoe-bauer-52-156,,University of Lagos,Student Ambassador,26 Dec 2021
+Ananya,Patel,https://www.linkedin.com/in/synthetic-ananya-patel-52-157,,Ixfen Pay,Strategy & Operations Associate,23 Mar 2023
+Felix,Banerjee,https://www.linkedin.com/in/synthetic-felix-banerjee-52-158,,Rikterapal Capital,Go-to-Market Lead,04 Jan 2026
+Bilal,Kumar,https://www.linkedin.com/in/synthetic-bilal-kumar-52-159,,Bryquiltera Health,Operations Lead,25 Aug 2022
+Leila,Moreau,https://www.linkedin.com/in/synthetic-leila-moreau-52-160,,Universidad de los Andes,Student,20 May 2023
+Mira,Garcia,https://www.linkedin.com/in/synthetic-mira-garcia-52-161,,National University of Singapore,Teaching Assistant,26 Apr 2023
+Zain,Shah,https://www.linkedin.com/in/synthetic-zain-shah-52-162,,Tetr College of Business,Student Ambassador,26 Aug 2023
+Lara,Wang,https://www.linkedin.com/in/synthetic-lara-wang-52-163,,Bocconi University,Student,20 Mar 2019
+Rafael,Mendes,https://www.linkedin.com/in/synthetic-rafael-mendes-52-164,,Novsolyar Ventures,Growth Marketing Manager,22 Mar 2026
+Yara,Lim,https://www.linkedin.com/in/synthetic-yara-lim-52-165,,London School of Economics,BBA Candidate,21 Apr 2024
+Rafael,Haddad,https://www.linkedin.com/in/synthetic-rafael-haddad-52-166,,Helcorrik Systems,Software Engineer,27 Feb 2023
+Valentina,Iyer,https://www.linkedin.com/in/synthetic-valentina-iyer-52-167,,Umezonov Ventures,Clinical Data Scientist,14 Oct 2022
+Mira,Pereira,https://www.linkedin.com/in/synthetic-mira-pereira-52-168,,Columbia University,BBA Candidate,05 Nov 2023
+Priya,Silva,https://www.linkedin.com/in/synthetic-priya-silva-52-169,,,Student,28 Sep 2024
+Sofia,Lee,https://www.linkedin.com/in/synthetic-sofia-lee-52-170,,National University of Singapore,BBA Candidate,22 Apr 2026
+Rafael,Mendes,https://www.linkedin.com/in/synthetic-rafael-mendes-52-171,,Loterayar Studio,Software Engineer,02 Oct 2021
+Jia,Singh,https://www.linkedin.com/in/synthetic-jia-singh-52-172,,Mintumelum Robotics,Head of Partnerships,16 Oct 2026
+Chen,Yilmaz,https://www.linkedin.com/in/synthetic-chen-yilmaz-52-173,,New York University,Student,07 Sep 2025
+Olu,Park,https://www.linkedin.com/in/synthetic-olu-park-52-174,,Universidad de los Andes,BBA Candidate,02 Sep 2022
+Lina,Ibrahim,https://www.linkedin.com/in/synthetic-lina-ibrahim-52-175,,Columbia University,Student,23 Oct 2025
+Felix,Alvarez,https://www.linkedin.com/in/synthetic-felix-alvarez-52-176,,Quilhelcor Pay,Recruiter,02 Apr 2026
+Hassan,Torres,https://www.linkedin.com/in/synthetic-hassan-torres-52-177,,Arikesari Labs,Senior Software Engineer,06 Sep 2026
+Isabel,Santos,https://www.linkedin.com/in/synthetic-isabel-santos-52-178,,Bryyarlo Bio,Staff Engineer,16 Jun 2020
+Jae,Han,https://www.linkedin.com/in/synthetic-jae-han-52-179,,Adobe,Engineering Manager,13 Sep 2026
+Ahmed,Lee,https://www.linkedin.com/in/synthetic-ahmed-lee-52-180,,London School of Economics,Teaching Assistant,10 Jul 2026
+Ishaan,Rao,https://www.linkedin.com/in/synthetic-ishaan-rao-52-181,ishaan.rao@example.com,Columbia University,Teaching Assistant,07 Sep 2022
+Khalid,Vargas,https://www.linkedin.com/in/synthetic-khalid-vargas-52-182,,American University of Dubai,BBA Candidate,09 Dec 2021
+Thandiwe,Obi,https://www.linkedin.com/in/synthetic-thandiwe-obi-52-183,thandiwe.obi@example.com,Columbia University,Teaching Assistant,21 Nov 2026
+Bilal,Lopez,https://www.linkedin.com/in/synthetic-bilal-lopez-52-184,,Unilever,Assistant Brand Manager,25 Apr 2023
+Gabriel,Moreau,https://www.linkedin.com/in/synthetic-gabriel-moreau-52-185,gabriel.moreau@example.com,,Open to work,10 Feb 2022
+Diego,Yilmaz,https://www.linkedin.com/in/synthetic-diego-yilmaz-52-186,,Ashoka University,BBA Candidate,18 Apr 2025
+Maya,Banerjee,https://www.linkedin.com/in/synthetic-maya-banerjee-52-187,,Umeyar,Brand Manager,02 Jul 2022
+Yuki,Adeyemi,https://www.linkedin.com/in/synthetic-yuki-adeyemi-52-188,,Ashoka University,Student Ambassador,10 Feb 2025
+Noah,Osei,https://www.linkedin.com/in/synthetic-noah-osei-52-189,,Zolumsol Bio,Member of Technical Staff,19 Jul 2025
+Jae,Mahmoud,https://www.linkedin.com/in/synthetic-jae-mahmoud-52-190,,Oratera Logistics,Product Manager,26 Oct 2022
+Mira,Duarte,https://www.linkedin.com/in/synthetic-mira-duarte-52-191,,New York University,Student,08 Jan 2024
+Mei,Obi,https://www.linkedin.com/in/synthetic-mei-obi-52-192,,Loquilix Logistics,Product Designer,16 Jul 2022
+Rafael,Verma,https://www.linkedin.com/in/synthetic-rafael-verma-52-193,,Universidad de los Andes,Student,06 Jun 2024
+Isabel,Abara,https://www.linkedin.com/in/synthetic-isabel-abara-52-194,,Mintcor Health,Research Engineer,10 May 2025
+Rania,Hossain,https://www.linkedin.com/in/synthetic-rania-hossain-52-195,,Trellumyar Labs,Product Manager,06 Nov 2021
+Tariq,Saleh,https://www.linkedin.com/in/synthetic-tariq-saleh-52-196,,University of Lagos,Student,10 Apr 2026
+Sebastian,Eze,https://www.linkedin.com/in/synthetic-sebastian-eze-52-197,,University of Toronto,Student,09 Dec 2024
+Camila,Tan,https://www.linkedin.com/in/synthetic-camila-tan-52-198,,Vexpal Capital,Software Engineering Intern,12 Dec 2024
+Rania,Obi,https://www.linkedin.com/in/synthetic-rania-obi-52-199,,New York University,Student Ambassador,16 Feb 2025
+Priya,Eze,https://www.linkedin.com/in/synthetic-priya-eze-52-200,,Google,Software Engineering Intern,22 Feb 2022
+Karan,Zhang,https://www.linkedin.com/in/synthetic-karan-zhang-52-201,,Dracor Labs,Software Engineer,19 Oct 2020
+Mei,Sato,https://www.linkedin.com/in/synthetic-mei-sato-52-202,,Ashoka University,Student,02 Jan 2026
+Priya,Santos,https://www.linkedin.com/in/synthetic-priya-santos-52-203,,Quilkesix Studio,Solutions Engineer,02 Aug 2022
+Tariq,Han,https://www.linkedin.com/in/synthetic-tariq-han-52-204,,National University of Singapore,Student Ambassador,08 Jan 2023
+Chidi,Shah,https://www.linkedin.com/in/synthetic-chidi-shah-52-205,,London School of Economics,Student,02 Jul 2022
+Sebastian,Patel,https://www.linkedin.com/in/synthetic-sebastian-patel-52-206,,Riklum Systems,Data Scientist,07 Oct 2024
+Ishaan,Yadav,https://www.linkedin.com/in/synthetic-ishaan-yadav-52-207,,Heltrello Health,Research Engineer,28 Jan 2025
+Isabel,Tan,https://www.linkedin.com/in/synthetic-isabel-tan-52-208,,Bocconi University,Student,06 Jul 2026
+Kabir,Tran,https://www.linkedin.com/in/synthetic-kabir-tran-52-209,,Vantari Ventures,Software Engineer,27 Aug 2026
+Valentina,Chen,https://www.linkedin.com/in/synthetic-valentina-chen-52-210,,Tetr College of Business,Teaching Assistant,21 Aug 2020
+Zain,Okafor,https://www.linkedin.com/in/synthetic-zain-okafor-52-211,zain.okafor@example.com,Orakes Capital,Clinical Data Scientist,09 May 2022
+Khalid,Saleh,https://www.linkedin.com/in/synthetic-khalid-saleh-52-212,,New York University,Student Ambassador,17 May 2025
+Andre,Lim,https://www.linkedin.com/in/synthetic-andre-lim-52-213,,Umetera Pay,Product Manager,16 Sep 2020
+Mohammed,Mensah,https://www.linkedin.com/in/synthetic-mohammed-mensah-52-214,,Goldman Sachs,Investment Banking Analyst,05 Jan 2022
+Zara,Mwangi,https://www.linkedin.com/in/synthetic-zara-mwangi-52-215,,Ashoka University,Student,28 Mar 2020
+Rania,Rossi,https://www.linkedin.com/in/synthetic-rania-rossi-52-216,,Bocconi University,Student,13 Nov 2026
+Chidi,Yilmaz,https://www.linkedin.com/in/synthetic-chidi-yilmaz-52-217,,Columbia University,BBA Candidate,27 Nov 2025
+Camila,Mahmoud,https://www.linkedin.com/in/synthetic-camila-mahmoud-52-218,,National University of Singapore,Teaching Assistant,18 Jan 2019
+Kai,Petrov,https://www.linkedin.com/in/synthetic-kai-petrov-52-219,,Ashmintdra Robotics,Talent Acquisition Specialist,25 Jan 2024
+Joon,Han,https://www.linkedin.com/in/synthetic-joon-han-52-220,,OpenAI,Software Engineer,07 Apr 2026
+Ahmed,Rao,https://www.linkedin.com/in/synthetic-ahmed-rao-52-221,,American University of Dubai,BBA Candidate,22 Mar 2024
+Khalid,Verma,https://www.linkedin.com/in/synthetic-khalid-verma-52-222,,Oradratrel Health,Management Trainee,15 Jun 2026
+Beatriz,Rahman,https://www.linkedin.com/in/synthetic-beatriz-rahman-52-223,,Yaryarcor Health,Product Manager,11 Feb 2020
+Naledi,Ibrahim,https://www.linkedin.com/in/synthetic-naledi-ibrahim-52-224,,Universidad de los Andes,Teaching Assistant,18 Sep 2021
+Kai,Osei,https://www.linkedin.com/in/synthetic-kai-osei-52-225,,Bocconi University,Teaching Assistant,25 Aug 2025
+Hassan,Eze,https://www.linkedin.com/in/synthetic-hassan-eze-52-226,,Ashora Foods,Software Engineer,12 Jan 2026
+Emeka,Shah,https://www.linkedin.com/in/synthetic-emeka-shah-52-227,,Ashoka University,BBA Candidate,26 Aug 2021
+Felix,Kato,https://www.linkedin.com/in/synthetic-felix-kato-52-228,,Loash AI,Supply Chain Analyst,23 Aug 2026
+Zain,Reyes,https://www.linkedin.com/in/synthetic-zain-reyes-52-229,,University of Toronto,Teaching Assistant,17 Mar 2025
+Aditi,Ng,https://www.linkedin.com/in/synthetic-aditi-ng-52-230,aditi.ng@example.com,Ariquilyar AI,Software Engineer,24 Apr 2019
+Rafael,Ahmed,https://www.linkedin.com/in/synthetic-rafael-ahmed-52-231,,Bocconi University,Teaching Assistant,01 Mar 2022
+Fatima,Petrov,https://www.linkedin.com/in/synthetic-fatima-petrov-52-232,,Fenari Logistics,Recruiter,25 Jan 2023
+Amara,Fernandes,https://www.linkedin.com/in/synthetic-amara-fernandes-52-233,,University of Lagos,BBA Candidate,23 Feb 2025
+Naledi,Bakr,https://www.linkedin.com/in/synthetic-naledi-bakr-52-234,,Ashoka University,Student,18 Jul 2026
+Zain,Rossi,https://www.linkedin.com/in/synthetic-zain-rossi-52-235,,Ariashvex Systems,Data Analyst,14 Feb 2019
+Lina,Silva,https://www.linkedin.com/in/synthetic-lina-silva-52-236,,Ionora Labs,Recruiter,16 Feb 2024
+Alejandro,Koh,https://www.linkedin.com/in/synthetic-alejandro-koh-52-237,,Google LLC,Software Engineer,28 May 2025
+Noah,Garcia,https://www.linkedin.com/in/synthetic-noah-garcia-52-238,,University of Lagos,Student,10 Aug 2021
+Camila,Suzuki,https://www.linkedin.com/in/synthetic-camila-suzuki-52-239,,Lumdra,Technical Recruiter,11 Jan 2023
+Jae,Shah,https://www.linkedin.com/in/synthetic-jae-shah-52-240,,Quilvex Foods,Software Engineer,24 Nov 2026
+Karan,Alvarez,https://www.linkedin.com/in/synthetic-karan-alvarez-52-241,,University of Toronto,Student,13 Feb 2025
+Aditi,Khan,https://www.linkedin.com/in/synthetic-aditi-khan-52-242,,American University of Dubai,BBA Candidate,08 Nov 2026
+Fatima,Khan,https://www.linkedin.com/in/synthetic-fatima-khan-52-243,,Universidad de los Andes,Student Ambassador,25 Jun 2026
+Omar,Vargas,https://www.linkedin.com/in/synthetic-omar-vargas-52-244,,Paloratrel Bio,Software Engineer,13 Apr 2025
+Ananya,Adeyemi,https://www.linkedin.com/in/synthetic-ananya-adeyemi-52-245,,London School of Economics,Student,13 Nov 2026
+Vikram,Mwangi,https://www.linkedin.com/in/synthetic-vikram-mwangi-52-246,,Wise,Head of Partnerships,27 Jan 2026
+Bilal,Iyer,https://www.linkedin.com/in/synthetic-bilal-iyer-52-247,,Vantlonov Bio,Data Analyst,10 Nov 2026
+Naledi,Osei,https://www.linkedin.com/in/synthetic-naledi-osei-52-248,,SpaceX,Business Operations Associate,13 Aug 2025
+Rania,Torres,https://www.linkedin.com/in/synthetic-rania-torres-52-249,,Universidad de los Andes,Student,05 Jul 2024
+Olu,Khan,https://www.linkedin.com/in/synthetic-olu-khan-52-250,,Columbia University,Student,01 Dec 2024
+Nadia,Mwangi,https://www.linkedin.com/in/synthetic-nadia-mwangi-52-251,,Columbia University,Teaching Assistant,13 Apr 2022
+Joon,Petrov,https://www.linkedin.com/in/synthetic-joon-petrov-52-252,,Universidad de los Andes,BBA Candidate,27 Mar 2021
+Sara,Hossain,https://www.linkedin.com/in/synthetic-sara-hossain-52-253,,Bryariari Capital,Recruiter,11 Jan 2025
+Omar,Lee,https://www.linkedin.com/in/synthetic-omar-lee-52-254,,American University of Dubai,Student Ambassador,20 May 2026
+Mei,Vargas,https://www.linkedin.com/in/synthetic-mei-vargas-52-255,,University of Lagos,Student Ambassador,03 Dec 2024
+Kenji,Mendes,https://www.linkedin.com/in/synthetic-kenji-mendes-52-256,,London School of Economics,Student,20 Jun 2022
+Kabir,Kato,https://www.linkedin.com/in/synthetic-kabir-kato-52-257,,Universidad de los Andes,Student,01 Nov 2022
+Leila,Mishra,https://www.linkedin.com/in/synthetic-leila-mishra-52-258,,Tetr College of Business,Student Ambassador,05 May 2025
+Thandiwe,Eze,https://www.linkedin.com/in/synthetic-thandiwe-eze-52-259,,,Open to work,18 Nov 2021
+Maya,Haddad,https://www.linkedin.com/in/synthetic-maya-haddad-52-260,,Ashoka University,Student Ambassador,14 Jan 2026
+Mohammed,Wong,https://www.linkedin.com/in/synthetic-mohammed-wong-52-261,mohammed.wong@example.com,University of Lagos,Teaching Assistant,15 Sep 2019
+Valentina,Das,https://www.linkedin.com/in/synthetic-valentina-das-52-262,,American University of Dubai,Teaching Assistant,05 Sep 2026
+Beatriz,Chen,https://www.linkedin.com/in/synthetic-beatriz-chen-52-263,,,Student,22 Nov 2026
+Wei,Nakamura,https://www.linkedin.com/in/synthetic-wei-nakamura-52-264,,Accenture,Business Analyst,18 Sep 2025
+Priya,Mwangi,https://www.linkedin.com/in/synthetic-priya-mwangi-52-265,,Helrik Pay,Recruiter,08 Jul 2025
+Yuki,Okafor,https://www.linkedin.com/in/synthetic-yuki-okafor-52-266,,,Student,19 Jun 2021
+Sara,Tran,https://www.linkedin.com/in/synthetic-sara-tran-52-267,,Quilteradra AI,Strategy & Operations Associate,22 Feb 2025
+Jae,Rahman,https://www.linkedin.com/in/synthetic-jae-rahman-52-268,,University of Lagos,Student Ambassador,22 Nov 2026
+Dina,Kato,https://www.linkedin.com/in/synthetic-dina-kato-52-269,,University of Lagos,BBA Candidate,13 Apr 2024
+Bilal,Nakamura,https://www.linkedin.com/in/synthetic-bilal-nakamura-52-270,,Corsol AI,Marketing Associate,13 Jan 2024
+Mohammed,Reyes,https://www.linkedin.com/in/synthetic-mohammed-reyes-52-271,,Loion Studio,Go-to-Market Lead,19 Oct 2020
+Khalid,Chen,https://www.linkedin.com/in/synthetic-khalid-chen-52-272,,Rikashyar Ventures,Operations Lead,21 May 2022
+Nour,Pereira,https://www.linkedin.com/in/synthetic-nour-pereira-52-273,,Ashoka University,Student,21 May 2025
+Karan,Verma,https://www.linkedin.com/in/synthetic-karan-verma-52-274,karan.verma@example.com,University of Toronto,Teaching Assistant,22 Dec 2024
+Wei,Mwangi,https://www.linkedin.com/in/synthetic-wei-mwangi-52-275,,Trelfen Logistics,Data Analyst,07 Nov 2020
+Jia,Abara,https://www.linkedin.com/in/synthetic-jia-abara-52-276,,Drahel Bio,Software Engineer,10 Apr 2023
+Diego,Ng,https://www.linkedin.com/in/synthetic-diego-ng-52-277,,Tetr College of Business,BBA Candidate,22 Aug 2023
+Isabel,Costa,https://www.linkedin.com/in/synthetic-isabel-costa-52-278,,Rikari Pay,Member of Technical Staff,12 Sep 2024
+Rohan,Khan,https://www.linkedin.com/in/synthetic-rohan-khan-52-279,,Universidad de los Andes,Student Ambassador,02 Aug 2024
+Sofia,Suzuki,https://www.linkedin.com/in/synthetic-sofia-suzuki-52-280,,University of Toronto,Teaching Assistant,27 Nov 2021
+Thandiwe,Banerjee,https://www.linkedin.com/in/synthetic-thandiwe-banerjee-52-281,,Bocconi University,Teaching Assistant,17 Aug 2020
+Thandiwe,Torres,https://www.linkedin.com/in/synthetic-thandiwe-torres-52-282,,Ashkes Studio,Strategy & Operations Associate,06 Dec 2022
+Kai,Nair,https://www.linkedin.com/in/synthetic-kai-nair-52-283,,Bocconi University,BBA Candidate,25 Nov 2026
+Rafael,Osei,https://www.linkedin.com/in/synthetic-rafael-osei-52-284,,,Freelancer,24 Sep 2024
+Khalid,Suzuki,https://www.linkedin.com/in/synthetic-khalid-suzuki-52-285,,Novume Pay,Recruiter,11 May 2023
+Tomas,Okafor,https://www.linkedin.com/in/synthetic-tomas-okafor-52-286,,,Open to work,09 Oct 2026
+Thandiwe,Mendes,https://www.linkedin.com/in/synthetic-thandiwe-mendes-52-287,,Universidad de los Andes,Student Ambassador,13 Apr 2026
+Nour,Jansen,https://www.linkedin.com/in/synthetic-nour-jansen-52-288,,New York University,Student Ambassador,08 May 2024
+Hana,Sato,https://www.linkedin.com/in/synthetic-hana-sato-52-289,,Kesfenyar Robotics,Management Trainee,21 Oct 2026
+Thandiwe,Abara,https://www.linkedin.com/in/synthetic-thandiwe-abara-52-290,,Oratera Labs,Data Analyst,20 Nov 2022
+Sara,Adeyemi,https://www.linkedin.com/in/synthetic-sara-adeyemi-52-291,,Bocconi University,BBA Candidate,07 Mar 2026
+Ayesha,Mensah,https://www.linkedin.com/in/synthetic-ayesha-mensah-52-292,ayesha.mensah@example.com,University of Toronto,Student,25 Jan 2025
+Kofi,Petrov,https://www.linkedin.com/in/synthetic-kofi-petrov-52-293,,Orasollo Bio,Product Manager,23 Dec 2025
+Wei,Shah,https://www.linkedin.com/in/synthetic-wei-shah-52-294,,University of Toronto,Student,10 May 2023
+Omar,Verma,https://www.linkedin.com/in/synthetic-omar-verma-52-295,,Vantyar Labs,Solutions Engineer,23 Dec 2023
+Ravi,Petrov,https://www.linkedin.com/in/synthetic-ravi-petrov-52-296,,Rikcoryar Studio,Software Engineer,09 Jul 2024
+Ahmed,Mensah,https://www.linkedin.com/in/synthetic-ahmed-mensah-52-297,,National University of Singapore,BBA Candidate,08 Nov 2019
+Chidi,Rao,https://www.linkedin.com/in/synthetic-chidi-rao-52-298,,University of Toronto,Student,14 Jul 2023
+Yuki,Bauer,https://www.linkedin.com/in/synthetic-yuki-bauer-52-299,,Columbia University,Student,28 Oct 2024
+Ravi,Nakamura,https://www.linkedin.com/in/synthetic-ravi-nakamura-52-300,,Apple,Software Engineering Intern,03 Dec 2024
+Sara,Reyes,https://www.linkedin.com/in/synthetic-sara-reyes-52-301,sara.reyes@example.com,Columbia University,Student Ambassador,05 May 2024
+Dina,Iyer,https://www.linkedin.com/in/synthetic-dina-iyer-52-302,dina.iyer@example.com,Yartrelsol Capital,Product Manager,16 Apr 2022
+Aarav,Nair,https://www.linkedin.com/in/synthetic-aarav-nair-52-303,aarav.nair@example.com,Lumfen Ventures,Product Manager,01 Jan 2026
+Lina,Nakamura,https://www.linkedin.com/in/synthetic-lina-nakamura-52-304,,Tetr College of Business,Student,07 Sep 2024
+Ayesha,Costa,https://www.linkedin.com/in/synthetic-ayesha-costa-52-305,ayesha.costa@example.com,Lumnovash Bio,Member of Technical Staff,05 Nov 2026
+Yuki,Wong,https://www.linkedin.com/in/synthetic-yuki-wong-52-306,,Yardraora Health,Head of Partnerships,12 Oct 2025
+Joon,Reyes,https://www.linkedin.com/in/synthetic-joon-reyes-52-307,,Bocconi University,BBA Candidate,18 Oct 2025
+Ravi,Okafor,https://www.linkedin.com/in/synthetic-ravi-okafor-52-308,,Novtrelash Capital,Go-to-Market Lead,27 May 2025
+Kofi,Ng,https://www.linkedin.com/in/synthetic-kofi-ng-52-309,,Bryquil Capital,Member of Technical Staff,13 Feb 2022
+Chen,Rossi,https://www.linkedin.com/in/synthetic-chen-rossi-52-310,,Ashoka University,Student,03 Nov 2024
+Zoe,Nakamura,https://www.linkedin.com/in/synthetic-zoe-nakamura-52-311,,University of Toronto,Student Ambassador,08 Mar 2019
+Hassan,Mensah,https://www.linkedin.com/in/synthetic-hassan-mensah-52-312,,Vexdra,Clinical Data Scientist,26 May 2026
+Liam,Fernandes,https://www.linkedin.com/in/synthetic-liam-fernandes-52-313,,Columbia University,Teaching Assistant,07 Mar 2021
+Mei,Suzuki,https://www.linkedin.com/in/synthetic-mei-suzuki-52-314,,,Student,08 Oct 2022
+Gabriel,Mishra,https://www.linkedin.com/in/synthetic-gabriel-mishra-52-315,,University of Lagos,Student,13 Dec 2021
+Kabir,Moreau,https://www.linkedin.com/in/synthetic-kabir-moreau-52-316,,Fenari Logistics,Software Engineer,21 Mar 2025
+Mira,Torres,https://www.linkedin.com/in/synthetic-mira-torres-52-317,,New York University,Student,13 Dec 2020
+Zara,Mendes,https://www.linkedin.com/in/synthetic-zara-mendes-52-318,,Universidad de los Andes,Teaching Assistant,14 Jun 2024
+Felix,Wang,https://www.linkedin.com/in/synthetic-felix-wang-52-319,,Aricor,Assistant Brand Manager,16 Apr 2024
+Zoe,Torres,https://www.linkedin.com/in/synthetic-zoe-torres-52-320,,New York University,Student Ambassador,15 Sep 2023
+Zain,Hossain,https://www.linkedin.com/in/synthetic-zain-hossain-52-321,,New York University,BBA Candidate,12 Dec 2021
+Emeka,Lee,https://www.linkedin.com/in/synthetic-emeka-lee-52-322,,Google,Director of Product,11 Sep 2023
+Olu,Tan,https://www.linkedin.com/in/synthetic-olu-tan-52-323,,Ashoka University,Student Ambassador,24 Apr 2026
+Jia,Castillo,https://www.linkedin.com/in/synthetic-jia-castillo-52-324,,,Open to work,17 Nov 2025
+Ines,Ibrahim,https://www.linkedin.com/in/synthetic-ines-ibrahim-52-325,,Yarmintyar Logistics,Software Engineer,14 Mar 2026
+Jae,Bakr,https://www.linkedin.com/in/synthetic-jae-bakr-52-326,,University of Lagos,BBA Candidate,10 Oct 2021
+Gabriel,Wang,https://www.linkedin.com/in/synthetic-gabriel-wang-52-327,,New York University,Student Ambassador,10 Oct 2021
+Kai,Das,https://www.linkedin.com/in/synthetic-kai-das-52-328,,Teranovume Foods,Clinical Data Scientist,16 Jun 2021
+Bilal,Diallo,https://www.linkedin.com/in/synthetic-bilal-diallo-52-329,,Fendra Ventures,Clinical Data Scientist,22 Aug 2024
+Khalid,Ng,https://www.linkedin.com/in/synthetic-khalid-ng-52-330,,Quilnovdra Labs,Risk Analyst,23 Aug 2022
+Andre,Abara,https://www.linkedin.com/in/synthetic-andre-abara-52-331,,Ionpal,Software Engineer,27 Sep 2026
+Ananya,Castillo,https://www.linkedin.com/in/synthetic-ananya-castillo-52-332,,University of Lagos,BBA Candidate,28 Feb 2026
+Kai,Vargas,https://www.linkedin.com/in/synthetic-kai-vargas-52-333,,Kesbryvex Logistics,Research Engineer,22 May 2023
+Lucas,Lim,https://www.linkedin.com/in/synthetic-lucas-lim-52-334,,Adobe,Software Engineer,24 Jul 2024
+Gabriel,Lim,https://www.linkedin.com/in/synthetic-gabriel-lim-52-335,,Tetr College of Business,Student,07 Aug 2021
+Amara,Castillo,https://www.linkedin.com/in/synthetic-amara-castillo-52-336,,Yarcorora Pay,Operations Lead,25 Aug 2026
+Zoe,Ibrahim,https://www.linkedin.com/in/synthetic-zoe-ibrahim-52-337,,Vantbryquil Foods,Data Analyst,16 Aug 2024
+Ines,Torres,https://www.linkedin.com/in/synthetic-ines-torres-52-338,,Helumetrel Systems,Product Manager,13 Jul 2022
+Kabir,Rao,https://www.linkedin.com/in/synthetic-kabir-rao-52-339,,National University of Singapore,Student,26 Sep 2021
+Emeka,Yilmaz,https://www.linkedin.com/in/synthetic-emeka-yilmaz-52-340,emeka.yilmaz@example.com,Minttrel Health,Assistant Brand Manager,16 Jan 2026
+Ananya,Garcia,https://www.linkedin.com/in/synthetic-ananya-garcia-52-341,,Universidad de los Andes,BBA Candidate,10 Jun 2024
+Kai,Singh,https://www.linkedin.com/in/synthetic-kai-singh-52-342,,National University of Singapore,Student,25 May 2025
+Maya,Rossi,https://www.linkedin.com/in/synthetic-maya-rossi-52-343,,Kespal Bio,Director of Product,21 Aug 2025
+Rohan,Ng,https://www.linkedin.com/in/synthetic-rohan-ng-52-344,,University of Lagos,Student,02 Jul 2026
+Emeka,Mendes,https://www.linkedin.com/in/synthetic-emeka-mendes-52-345,,University of Toronto,BBA Candidate,04 Sep 2020
+Andre,Suzuki,https://www.linkedin.com/in/synthetic-andre-suzuki-52-346,,University of Toronto,BBA Candidate,08 Apr 2023
+Nour,Qureshi,https://www.linkedin.com/in/synthetic-nour-qureshi-52-347,,London School of Economics,BBA Candidate,16 May 2022
+Ines,Park,https://www.linkedin.com/in/synthetic-ines-park-52-348,,Ashzo Pay,Product Manager,28 Oct 2021
+Liam,Moreau,https://www.linkedin.com/in/synthetic-liam-moreau-52-349,,Trelcorvex Studio,Software Engineer,18 Mar 2024
+Vikram,Pereira,https://www.linkedin.com/in/synthetic-vikram-pereira-52-350,,New York University,Teaching Assistant,24 Aug 2025
+Alejandro,Shah,https://www.linkedin.com/in/synthetic-alejandro-shah-52-351,,Deloitte,Strategy Analyst,09 Aug 2026
+Liam,Rossi,https://www.linkedin.com/in/synthetic-liam-rossi-52-352,liam.rossi@example.com,University of Toronto,Teaching Assistant,08 Aug 2022
+Lara,Ahmed,https://www.linkedin.com/in/synthetic-lara-ahmed-52-353,,University of Lagos,Teaching Assistant,23 Sep 2025
+Jia,Fernandes,https://www.linkedin.com/in/synthetic-jia-fernandes-52-354,,Bocconi University,Teaching Assistant,07 Jan 2021
+Lina,Moreau,https://www.linkedin.com/in/synthetic-lina-moreau-52-355,,New York University,Student,11 Feb 2024
+Sofia,Bakr,https://www.linkedin.com/in/synthetic-sofia-bakr-52-356,,University of Lagos,Student,13 Jan 2024
+Elena,Novak,https://www.linkedin.com/in/synthetic-elena-novak-52-357,,Morgan Stanley,Equity Research Associate,19 Sep 2022
+Camila,Mwangi,https://www.linkedin.com/in/synthetic-camila-mwangi-52-358,,Vantquilash Logistics,Software Engineer,02 Aug 2021
+Nadia,Obi,https://www.linkedin.com/in/synthetic-nadia-obi-52-359,,Fenpal Labs,Supply Chain Analyst,09 Nov 2023
+Aditi,Rao,https://www.linkedin.com/in/synthetic-aditi-rao-52-360,,Novora,Research Engineer,18 Aug 2024
+Mei,Santos,https://www.linkedin.com/in/synthetic-mei-santos-52-361,,Bocconi University,Teaching Assistant,14 Nov 2025
+Wei,Yadav,https://www.linkedin.com/in/synthetic-wei-yadav-52-362,,Oranov Pay,Software Engineer,13 Nov 2025
+Priya,Novak,https://www.linkedin.com/in/synthetic-priya-novak-52-363,,Bocconi University,Teaching Assistant,16 Jun 2022
+Zoe,Ahmed,https://www.linkedin.com/in/synthetic-zoe-ahmed-52-364,,Sequoia Capital,Analyst,15 May 2024
+Omar,Jansen,https://www.linkedin.com/in/synthetic-omar-jansen-52-365,,Corkesari AI,Talent Acquisition Partner,03 Aug 2026
+Noah,Lim,https://www.linkedin.com/in/synthetic-noah-lim-52-366,,American University of Dubai,Student Ambassador,05 Feb 2024
+Naledi,Alvarez,https://www.linkedin.com/in/synthetic-naledi-alvarez-52-367,,London School of Economics,Student Ambassador,04 Jul 2023
+Nadia,Han,https://www.linkedin.com/in/synthetic-nadia-han-52-368,,Quilkesrik,Recruiter,13 Mar 2025
+Dina,Obi,https://www.linkedin.com/in/synthetic-dina-obi-52-369,,Oralum Logistics,Recruiter,21 Feb 2019
+Ananya,Hossain,https://www.linkedin.com/in/synthetic-ananya-hossain-52-370,,Umezopal Health,Talent Acquisition Partner,25 Feb 2024
+Kai,Oliveira,https://www.linkedin.com/in/synthetic-kai-oliveira-52-371,,Ionterakes,Research Engineer,25 Dec 2023
+Leila,Zhang,https://www.linkedin.com/in/synthetic-leila-zhang-52-372,,Yaroraari Logistics,Product Marketing Manager,26 Apr 2020
+Mira,Ahmed,https://www.linkedin.com/in/synthetic-mira-ahmed-52-373,,Corsol Health,Software Engineer,07 May 2025
+Liam,Kato,https://www.linkedin.com/in/synthetic-liam-kato-52-374,,Universidad de los Andes,Student,01 Jul 2023
+Camila,Koh,https://www.linkedin.com/in/synthetic-camila-koh-52-375,,Columbia University,BBA Candidate,21 Jan 2025
+Kenji,Khan,https://www.linkedin.com/in/synthetic-kenji-khan-52-376,,Microsoft,Director of Product,23 May 2026
+Nour,Ahmed,https://www.linkedin.com/in/synthetic-nour-ahmed-52-377,nour.ahmed@example.com,Ashoka University,BBA Candidate,11 Mar 2026
+Rafael,Iyer,https://www.linkedin.com/in/synthetic-rafael-iyer-52-378,,University of Lagos,Student,13 Feb 2022
+Omar,Adeyemi,https://www.linkedin.com/in/synthetic-omar-adeyemi-52-379,,Ariix Ventures,Product Manager,22 Mar 2022
+Zain,Das,https://www.linkedin.com/in/synthetic-zain-das-52-380,,University of Lagos,Student,28 Oct 2020
+Vikram,Rossi,https://www.linkedin.com/in/synthetic-vikram-rossi-52-381,,Teraashzo Studio,Product Manager,10 Mar 2025
+Mira,Sato,https://www.linkedin.com/in/synthetic-mira-sato-52-382,,Novumevex Logistics,Talent Acquisition Partner,01 Jan 2021
+Jia,Duarte,https://www.linkedin.com/in/synthetic-jia-duarte-52-383,,Universidad de los Andes,Student,21 Jul 2025
+Zara,Iyer,https://www.linkedin.com/in/synthetic-zara-iyer-52-384,,Loari Health,Assistant Brand Manager,18 Mar 2023
+Ravi,Abara,https://www.linkedin.com/in/synthetic-ravi-abara-52-385,,Loyarfen Ventures,Product Manager,01 Apr 2026
+Thandiwe,Costa,https://www.linkedin.com/in/synthetic-thandiwe-costa-52-386,,National University of Singapore,Teaching Assistant,28 Feb 2025
+Mei,Fernandes,https://www.linkedin.com/in/synthetic-mei-fernandes-52-387,,Quilhel Bio,Software Engineer,01 Sep 2023
+Aditi,Duarte,https://www.linkedin.com/in/synthetic-aditi-duarte-52-388,,Columbia University,Student Ambassador,22 Nov 2022
+Mei,Zhang,https://www.linkedin.com/in/synthetic-mei-zhang-52-389,,Universidad de los Andes,Student Ambassador,01 Jun 2021
+Rohan,Iyer,https://www.linkedin.com/in/synthetic-rohan-iyer-52-390,,Yarrikpal Logistics,Software Engineer,07 Nov 2026
+Nour,Das,https://www.linkedin.com/in/synthetic-nour-das-52-391,,Yardraora Health,Data Analyst,24 Dec 2021
+Isabel,Kapoor,https://www.linkedin.com/in/synthetic-isabel-kapoor-52-392,,Ashtrelquil Foods,Product Manager,10 May 2025
+Wei,Santos,https://www.linkedin.com/in/synthetic-wei-santos-52-393,,Tetr College of Business,Student,24 Apr 2025
+Thandiwe,Nair,https://www.linkedin.com/in/synthetic-thandiwe-nair-52-394,,Kesnovtrel Health,Product Designer,27 Oct 2022
+Mohammed,Nair,https://www.linkedin.com/in/synthetic-mohammed-nair-52-395,,Bocconi University,Teaching Assistant,15 Mar 2022
+Javier,Mwangi,https://www.linkedin.com/in/synthetic-javier-mwangi-52-396,,Lumheltrel Systems,Go-to-Market Lead,07 Apr 2025
+Ahmed,Chen,https://www.linkedin.com/in/synthetic-ahmed-chen-52-397,,Lumheltrel Systems,Recruiter,18 Dec 2024
+Chidi,Saleh,https://www.linkedin.com/in/synthetic-chidi-saleh-52-398,,Ashrik Bio,Software Engineer,19 May 2024
+Yuki,Santos,https://www.linkedin.com/in/synthetic-yuki-santos-52-399,,Ixfenion Pay,Operations Lead,20 Jan 2019
+Isabel,Kim,https://www.linkedin.com/in/synthetic-isabel-kim-52-400,,Rikrik Bio,Product Manager,12 Aug 2020
+Zain,Iyer,https://www.linkedin.com/in/synthetic-zain-iyer-52-401,,Yarvantrik Capital,Software Engineer,28 May 2022
+Nadia,Bakr,https://www.linkedin.com/in/synthetic-nadia-bakr-52-402,,Tetr College of Business,Student,08 Feb 2024
+Aarav,Haddad,https://www.linkedin.com/in/synthetic-aarav-haddad-52-403,,Tetr College of Business,Student,15 Apr 2026
+Sara,Lee,https://www.linkedin.com/in/synthetic-sara-lee-52-404,,New York University,Student,14 Feb 2025
+Lara,Koh,https://www.linkedin.com/in/synthetic-lara-koh-52-405,,London School of Economics,Teaching Assistant,26 Feb 2024
+Ishaan,Tran,https://www.linkedin.com/in/synthetic-ishaan-tran-52-406,,Google LLC,Software Engineering Intern,12 May 2023
+Mira,Rahman,https://www.linkedin.com/in/synthetic-mira-rahman-52-407,,University of Toronto,BBA Candidate,21 Oct 2023
+Kenji,Hossain,https://www.linkedin.com/in/synthetic-kenji-hossain-52-408,,Columbia University,Student,06 Nov 2025
+Dina,Patel,https://www.linkedin.com/in/synthetic-dina-patel-52-409,,Columbia University,Student,02 Nov 2025
+Ravi,Iyer,https://www.linkedin.com/in/synthetic-ravi-iyer-52-410,,Ionashsol Foods,Go-to-Market Lead,15 Jul 2025
+Mohammed,Yadav,https://www.linkedin.com/in/synthetic-mohammed-yadav-52-411,,National University of Singapore,BBA Candidate,24 Sep 2024
+Zara,Verma,https://www.linkedin.com/in/synthetic-zara-verma-52-412,,Tetr College of Business,Student Ambassador,17 Sep 2024
+Arjun,Eze,https://www.linkedin.com/in/synthetic-arjun-eze-52-413,,University of Lagos,Teaching Assistant,17 May 2022
+Amara,Qureshi,https://www.linkedin.com/in/synthetic-amara-qureshi-52-414,,Bocconi University,Student,14 Oct 2024
+Zoe,Costa,https://www.linkedin.com/in/synthetic-zoe-costa-52-415,,London School of Economics,Student,20 Oct 2021
+Wei,Castillo,https://www.linkedin.com/in/synthetic-wei-castillo-52-416,,London School of Economics,Student,21 Feb 2026
+Priya,Singh,https://www.linkedin.com/in/synthetic-priya-singh-52-417,,Helumetera Capital,Software Engineering Intern,15 Aug 2025
+Kofi,Patel,https://www.linkedin.com/in/synthetic-kofi-patel-52-418,,University of Toronto,Student,10 Jun 2023
+Priya,Torres,https://www.linkedin.com/in/synthetic-priya-torres-52-419,,London School of Economics,Teaching Assistant,03 Oct 2020
+Ravi,Banerjee,https://www.linkedin.com/in/synthetic-ravi-banerjee-52-420,,University of Toronto,Student,02 Jul 2024
+Lara,Alvarez,https://www.linkedin.com/in/synthetic-lara-alvarez-52-421,,Bocconi University,Student,05 Apr 2022
+Valentina,Khan,https://www.linkedin.com/in/synthetic-valentina-khan-52-422,,Kesbryora AI,Brand Manager,17 Apr 2024
+Jia,Kumar,https://www.linkedin.com/in/synthetic-jia-kumar-52-423,jia.kumar@example.com,Ashoka University,Student,14 Aug 2024
+Valentina,Tran,https://www.linkedin.com/in/synthetic-valentina-tran-52-424,,University of Toronto,Student,02 Jul 2020
+Emeka,Eze,https://www.linkedin.com/in/synthetic-emeka-eze-52-425,,Teraora Labs,Product Designer,02 Jan 2026
+Zara,Alvarez,https://www.linkedin.com/in/synthetic-zara-alvarez-52-426,zara.alvarez@example.com,Razorpay,Head of Partnerships,07 Jun 2025
+Aarav,Wong,https://www.linkedin.com/in/synthetic-aarav-wong-52-427,,Ashoka University,Student,16 Sep 2023
+Aisha,Okafor,https://www.linkedin.com/in/synthetic-aisha-okafor-52-428,,Columbia University,BBA Candidate,10 Sep 2021
+Mohammed,Castillo,https://www.linkedin.com/in/synthetic-mohammed-castillo-52-429,,McKinsey,Engagement Manager,12 Apr 2026
+Isabel,Jansen,https://www.linkedin.com/in/synthetic-isabel-jansen-52-430,,Tetr College of Business,Teaching Assistant,23 Sep 2019
+Nina,Kato,https://www.linkedin.com/in/synthetic-nina-kato-52-431,,London School of Economics,Student,27 Aug 2021
+Ravi,Torres,https://www.linkedin.com/in/synthetic-ravi-torres-52-432,ravi.torres@example.com,Kesterazo Ventures,Product Manager,16 Apr 2024
+Emeka,Ng,https://www.linkedin.com/in/synthetic-emeka-ng-52-433,,Teradra AI,Software Engineer,08 Jul 2025
+Isabel,Novak,https://www.linkedin.com/in/synthetic-isabel-novak-52-434,,National University of Singapore,Student Ambassador,16 Apr 2023
+Tariq,Obi,https://www.linkedin.com/in/synthetic-tariq-obi-52-435,,Bocconi University,Student Ambassador,13 Jan 2022
+Kai,Verma,https://www.linkedin.com/in/synthetic-kai-verma-52-436,,Tetr College of Business,Student,18 Aug 2026
+Sebastian,Torres,https://www.linkedin.com/in/synthetic-sebastian-torres-52-437,,Ionriklum Foods,Software Engineer,09 Oct 2023
+Omar,Kim,https://www.linkedin.com/in/synthetic-omar-kim-52-438,,Vantvexdra Foods,Software Engineering Intern,20 Sep 2025
+Mohammed,Park,https://www.linkedin.com/in/synthetic-mohammed-park-52-439,,J.P. Morgan,Campus Recruiter,18 Apr 2026
+Kenji,Khan,https://www.linkedin.com/in/synthetic-kenji-khan-52-440,,Vantorapal Logistics,Product Manager,14 Feb 2024
+Ravi,Qureshi,https://www.linkedin.com/in/synthetic-ravi-qureshi-52-441,,Drasol AI,Software Engineering Intern,27 Mar 2022
+Mei,Ahmed,https://www.linkedin.com/in/synthetic-mei-ahmed-52-442,,Bocconi University,Student,10 Jul 2023
+Javier,Shah,https://www.linkedin.com/in/synthetic-javier-shah-52-443,,University of Toronto,Student,09 Mar 2021
+Valentina,Abara,https://www.linkedin.com/in/synthetic-valentina-abara-52-444,,University of Toronto,Teaching Assistant,09 Nov 2026
